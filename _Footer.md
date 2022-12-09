@@ -1,1 +1,0 @@
-![AirlockSequenceDiagram](https://github.com/BrokAnkle/AirlockModuleSystem_UnrealEnginePlugin/blob/main/Utilis/References/AirlockSequenceDiagram.drawio.svg)
